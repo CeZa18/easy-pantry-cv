@@ -32,7 +32,7 @@ The pretrained model does not use these custom classes.
 
 ### Baseline 01 — Generic Object Recognition
 
-![Baseline 01](baseline_01_bottles.png)
+results/examples/baseline/Baseline_04.png
 
 **Observed behavior:**
 
@@ -47,7 +47,7 @@ to the Easy Pantry inventory categories.
 
 ### Baseline 02 — Taxonomy Mismatch
 
-![Baseline 02](baseline_02_stop_sign_book.png)
+results/examples/baseline/Baseline_02.png
 
 **Observed behavior:**
 
@@ -61,7 +61,7 @@ general pretrained model and the Easy Pantry-specific task.
 
 ### Baseline 03 — Weak Prediction
 
-![Baseline 03](baseline_03_donut_book.png)
+results/examples/baseline/Baseline_03.png
 
 **Observed behavior:**
 
@@ -72,7 +72,7 @@ the target Easy Pantry categories.
 
 ### Baseline 05 — Strong Baseline Failure Example
 
-![Baseline 05](baseline_05_books.png)
+results/examples/baseline/Baseline_05.png
 
 **Observed behavior:**
 

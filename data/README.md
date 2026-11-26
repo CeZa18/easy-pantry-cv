@@ -113,6 +113,18 @@ the initial project scope.
 Additional class-specific annotation rules will be documented as the
 dataset is reviewed.
 
+## Preprocessing and Augmentation
+
+### Preprocessing
+
+- Auto-Orient: Applied
+- Resize: Stretch to 640x640
+
+### Augmentation
+
+- Flip: Horizontal
+- Rotation: Between -5° and +5°
+
 ## Dataset Quality Checks
 
 Before training, the dataset will be reviewed for:
@@ -313,3 +325,57 @@ simple visual shortcuts such as:
     box -> pasta_box
     bag -> snack_bag
     can -> soda_can
+
+## Easy Pantry Dataset V1.04 — FROZEN
+
+Dataset V1.04 is the frozen dataset for the first custom
+YOLO11 fine-tuning experiment.
+
+### Dataset Source
+
+All 112 source images were collected specifically for the
+Easy Pantry project.
+
+No public dataset images were included in V1.04.
+
+### Target Classes
+
+- `beverage_container`
+- `pasta_box`
+- `snack_bag`
+
+### Dataset Size
+
+- Source images: 112
+- Bounding-box annotations: 522
+- Classes: 3
+
+### Class Distribution
+
+| Class | Total | Train | Validation | Test |
+|---|---:|---:|---:|---:|
+| snack_bag | 177 | 154 | 11 | 12 |
+| beverage_container | 175 | 150 | 11 | 14 |
+| pasta_box | 170 | 149 | 12 | 9 |
+| Total | 522 | 453 | 34 | 35 |
+
+### Image Split
+
+| Split | Images |
+|---|---:|
+| Training | 89 |
+| Validation | 10 |
+| Test | 13 |
+| Total | 112 |
+
+### Freeze Policy
+
+Dataset V1.04 will not be modified after EXP-01 training
+begins.
+
+If an annotation or dataset-quality problem is discovered,
+the correction will be documented in a subsequent dataset
+version rather than silently modifying V1.04.
+
+The test split will remain locked until final model
+evaluation.

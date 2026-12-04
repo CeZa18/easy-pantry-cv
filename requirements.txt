@@ -1,7 +1,12 @@
-numpy
-pandas
-matplotlib
-Pillow
-opencv-python
-jupyter
+# Easy Pantry - ITAI 1378 Final Project
+# Core dependencies for detection, dataset access, visualization,
+# and Gemini multimodal interpretation.
+
 ultralytics
+roboflow
+google-genai==2.12.1
+
+opencv-python
+Pillow
+matplotlib
+PyYAML

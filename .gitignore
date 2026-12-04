@@ -9,19 +9,31 @@ venv/
 
 # Environment / secrets
 .env
-*.env
+.env.*
+*.key
+credentials.json
+service-account*.json
 
-# Model weights
+# Model weights / exports
 *.pt
 *.pth
 *.onnx
 
-# YOLO output
+# YOLO generated output
 runs/
+easy_pantry_runs/
+
+# Downloaded Roboflow datasets
+Easy-Pantry-*/
 
 # Dataset images / annotations
 data/images/
 data/labels/
+data/raw/
+
+# Temporary / archive files
+*.zip
+*.tmp
 
 # OS
 .DS_Store

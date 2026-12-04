@@ -1,0 +1,35 @@
+{
+    "experiment": "EXP-002",
+    "model": "YOLO11n",
+    "dataset": "Easy Pantry V1.05",
+    "roboflow_version": 10,
+    "split": "test",
+    "test_images": 13,
+    "test_instances": 40,
+    "precision": 0.706,
+    "recall": 0.791,
+    "mAP50": 0.758,
+    "mAP50_95": 0.516,
+    "beverage_container": {
+        "precision": 0.658,
+        "recall": 0.826,
+        "mAP50": 0.718,
+        "mAP50_95": 0.51
+    },
+    "pasta_box": {
+        "precision": 0.99,
+        "recall": 0.714,
+        "mAP50": 0.872,
+        "mAP50_95": 0.669
+    },
+    "snack_bag": {
+        "precision": 0.47,
+        "recall": 0.833,
+        "mAP50": 0.682,
+        "mAP50_95": 0.371
+    },
+    "inference_ms_per_image": 5.6,
+    "postprocess_ms_per_image": 1.0,
+    "preprocess_ms_per_image": 0.4,
+    "post_test_tuning": false
+}
